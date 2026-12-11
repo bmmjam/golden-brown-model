@@ -19,3 +19,11 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory web
 | Шаг | Бег |
 | --- | --- |
 | ![Рыцарь в движении, вид на плащ](screenshots/cape_walk.jpg) | ![Анимация бега](screenshots/run.jpg) |
+
+## Модель Blender
+
+Исходная сцена рыцаря сохранена в двух частях. Соберите файл командой ниже и откройте его в Blender. В той же папке лежат скрипты сборки доспехов и настройки движения.
+
+```sh
+cat blender/knight.blend.part-aa blender/knight.blend.part-ab > blender/knight.blend
+```

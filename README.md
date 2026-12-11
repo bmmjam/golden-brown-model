@@ -27,3 +27,5 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory web
 ```sh
 cat blender/knight.blend.part-aa blender/knight.blend.part-ab > blender/knight.blend
 ```
+
+В `assets` собраны концепты, варианты модели и анимации. Чтобы восстановить исходный GLB, выполните `cat assets/model/knight_raw.glb.part-* > assets/model/knight_raw.glb`.

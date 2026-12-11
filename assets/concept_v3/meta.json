@@ -1,0 +1,29 @@
+{
+  "resource": "image-to-image",
+  "task": {
+    "id": "01a243ba-8a8c-73c8-a493-8c5dae2c1b18",
+    "type": "image-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1796432630603,
+    "started_at": 1796432630620,
+    "finished_at": 1796432658870,
+    "expires_at": 1796691858870,
+    "image_urls": [
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243ba-f808-73a4-8b73-e09409188c27_part_0.png?Expires=1796691858&Signature=KgATjciQ-qholGFmNPMI95nY9Y-kSc3sOYtlFRKhZXUM99NSTvuTify0brwiNSVq7HJfUWM8OwFtMMTYJR62AzkLK7lc2DpekG2mV~ysd8m7fadRYk96g3SE7qtLWLMxINSlxDuQ9Jr~nruh1~LL5PIoXnLt5w7Ras~zxcnnpCaAyJHjjPwyHp7bQSpcf9oJnZ8BOR85HD-80uzHX0yGxep8~~pRdfl2S5ag8q8ngPND9BtmkS9G-SLVXmP3JnwJgGYgJVnsS-TYKWQ7IZxPMmJdmvByOlpc9pL1V1aqQ2NBkY9z0S7HSNzkQeV5SDK4Ey-nYrAv7~o0dg9OTyfmhg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243ba-f808-73a4-8b73-e09409188c27_part_1.png?Expires=1796691858&Signature=DUcn5I1WUIph2UMs9hKiTnLFCnL46pl-uucYC02xg77ooqKExuskCAp5OyYxm3Q7uAXm7pBCdiQyH01eFYs~nOkJOETrFGNBPBZE3dg0texf1fL6-WrDqjJ7SclaPXqcthZb2tebB0yuoTOeGKsNBxpNFKPMBZ~m82Plf8-SWVrIJarrTEjLcq7CsuGQv~qnry475N8Y6V-QVryEWPDHFMpOaMruQUhUsye7d8p4g4S6RVAaXjeymjaWg8RBlAapTG~L3ez490RcQZ1WoS68p43Dj3PUSg81C9sAxQTtP4vf2yx9z~~8wqkCq~OfuAawKTvAAs2xOB5XelWGJLrC-w__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243ba-f808-73a4-8b73-e09409188c27_part_2.png?Expires=1796691858&Signature=MduEwY0HunHCnXOzLM-hS31AV2leVxAKIYsWF44cb3zrbPtlyXJ67x-JX5jD1BbkwY2MVU6jCcweWuAbPqofAEMrlt6A79hNydiLtiuavWvY8Ppcj1fl1odLBgQ939987hTYeee4VJoZR4x6WFPHRADHS6QSyIS9pwJtMb2aDACN7pRLxMrzrAsX1X80hgJd51uJgEWWjlPRPeNwVO9ctQpxxDtDfBIeaRBaQkSSnMIF-lCPtqAN34ucKfF8hhWFp5wlcA9GXVI5WSEQqzqqpc1SRK7NcKLmEoaschnDJygR0tl6BJ5oNqmRAJLzR4w7E-1yNVGz9VToSecAas9cdA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 12,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Keep exactly the same knight, same armor shapes, same gunmetal steel colour, same dark maroon-brown wool cloak, same A-pose and same plain grey studio background. Add more realistic, functional craftsmanship detail so the armor does not look flat, while staying noble and restrained with NO gold, NO engraving, NO decorative ornaments: raised rolled edges along plate borders; subtle shallow fluting ridges on the breastplate and helmet; plain domed steel rivets at every joint; visible brown leather straps with small iron buckles on arms and legs; riveted lames with clear overlaps; chainmail (riveted mail) visible at armpits, elbows inner side, neck gorget gap and a short mail skirt under the faulds; a quilted dark gambeson edge peeking out at the neck; small breathing holes on the right side of the visor; a simple leather-wrapped sword grip with a plain iron wheel pommel. Battle-worn surface: many fine scratches, small dents and nicks, slightly darker oxidised recesses and brighter polished edges, so the steel shines strongly on highlights. The cloak gets a slightly frayed hem and a simple iron clasp. Highly detailed, realistic, AAA game character reference sheet."
+  },
+  "saved_files": [
+    "/Users/jam/golden-brown/assets/concept_v3/image_0.png",
+    "/Users/jam/golden-brown/assets/concept_v3/image_1.png",
+    "/Users/jam/golden-brown/assets/concept_v3/image_2.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-12-05T01:04:18.393Z"
+}

@@ -1,0 +1,66 @@
+{
+  "resource": "multi-image-to-3d",
+  "task": {
+    "id": "01a243bb-f354-7282-a91e-672ccc60bb6e",
+    "type": "multi-image-to-3d",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1796432724626,
+    "started_at": 1796432724636,
+    "finished_at": 1796432842979,
+    "expires_at": 1796692042979,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/model.glb?Expires=1796692042&Signature=ZaaJIM0-skwNKjZAPDLYFtFMRprmGtM7RqFQYbbrhJWZrZL5pOOGyBhiJg~bbFlwj~TWXSQ58uAqcz5etGC65sWslSlBMmjobZZTUzyLNbBFPUyBWcKUi1pwjvlAn6O-enWW6cLxlMAWjU1kqZaGL9gZVAcaS4w~l1t9X6vjB3z760vcV9fLfG3N-czm4rxSzM~sQrDhbqmBbm2TiZFl1DyjmuZ1lyMxwtMy9zAcReqeeHeKnX83txJzrug97NBtOsxO7KK4dNiz8ZclL0SGlSsd6dB9Q9dJDEtg45baMVYtBmBfGSkHBWLLCUO-B5tFRiYLwx-w95n-H1erj0dfwQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/texture_0.png?Expires=1796692042&Signature=qjSZXdIa0QfiPrF-LT4riOC-A5Vqmy4Sa134Ehd~okCcLGr1OMF-kH8uFj6RCw7Gc03Rwq3e6zcn8ii6pvGQ5SBIHzaFistVZkATbnMIC3HysyMYdHcyb2EjXqSgUA~LUd4tJPqrsLoZGLEe5QGexk7uNMjLImCd-KRFUHPWibqHHFlkM3PLj5Vs-vcVGCI98xdnnpKdn6VXyYe4bL3AMx04BSOz72FFyrZcyUwFnZOXmt4bUds11Fnay7g2hHar-PXbl3J4BMOVcAbt689Bzpc4hjw4pmYcEFsDvwAGeANyCiWPZRbeqm1XZU7LtRs~hnRyRE90FNPU~c9ZrXOWAg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/texture_0_metallic.png?Expires=1796692042&Signature=K-WEmWUtyUGUmKVznqyM3UjtoFpMfKMog1ahT6gYtPvpuhAQqetQHJj87cpM9sKfIrmTXU~7g01xpDHPqZKNCkAq76ZjJJE5vcd8Y7r~SvSTvorGdR73OM3E3Ryeqq~g7XflqpqQGoAbcIw0iua0gypAZ3TURmw8f74QwE7HEfb93Su9HewNOK6Gn43ABZrcfyTAfA3nUVgkIK3ikqArzIwDLQtafH1brI5FfKLi8u7hddnOZbZUoPZ4rxGE62jRwDWhvDhKAn0dnW5qYyluZXvR2BucFjNjskcRnHKArnOrflNM~cj7IPMSIpUyN2PWSvyveJsIlklWQpTDJI3PBw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/texture_0_normal.png?Expires=1796692042&Signature=FrNqwJG7wErioHwuVtS6oZgwWK4kl1WscLQJdUha3OzxEKWvxuwX46d1GDQMbNuqvFimb8gd2tXiOhX7IL65UQPet~YYTBG9sUgTlqycEj90StGTmEPreK12t0bNRiIW1MHVI3QTIaKz63Q2b1rVOcZc5a~3DDCsCP~3TgxTd8rnmz4ufjcdPl4XyJw-y-kAR7c9y1IJUYWYPQhqIr4I~L0tEG48KV-0zACaZiABW0WXrSyT9gosBXdn5ngBONpT3wIg2dovUno5uuPGgAeMbFq48hgKmTuRFGB5XrQi~D2PVjaUOZnk7ziIZlR-NnxNcl8Zl3f1-y7~COO~YrcJRw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/texture_0_roughness.png?Expires=1796692042&Signature=KKjltSOGNr5aX0xiF0dsOFo1vpKj1b64SIUDoZDvTB2z3c0MpT6DeQWvAh3rtwblnmpH~zQKH-j2VYEJpF6fZzUQZTDmTgbvp3s-YYn8DGY7dIUjVzZ-kBNb9iwVLpicf-TjgZf5CQK3XnquQY9Z-g~8WcI2R2Xt2-K9niq4phLQRKaBzL30pp48VknDZ~rpFFKj3BMeebZBYHpEx5-3X0FFDt2qs74W-7YqR8Rcbb316piLDO9kZ-GOrmJzKnjs9JtzK5CGnahHdrIs4-Pmkwi9slD234DplmwBuv~oh0dMfqkVX-Tykn41pGZe8tJeX4ltLTpTZaAHYhky5pNklg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/preview.png?Expires=1796692042&Signature=K-ufUQ6Dq2rj7lsXKBUCfTwNNnoqAx-onz7ncEdprC7Wg7EixF0HT5lrDRQzWd~cEhQSCMS3aW6TiKuBXaYbLTPFijndjQzPbsX2zjj9HPMN~FPEcGZNEBZ1VOnl9UFmfEZVJUlbjPRpE2sS1P7bRkLVCGeQJqM8gwtEqSEq26l0EWx7VnGPENEJAqOaWSTTv9yNGg9p~0I2~pKxg8ooStGWex6C-DrsEm~-m4e1W8kGHbqp-c2wvDmdBAIlAGmek-ouVmC205YWyv-JL5zOdl6WUnnkcblFBTcyMYnJoDggLI1lb49G6hLcClhWiX0708Co-J7rYczThX1Cc9OAcQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 30,
+    "texture_prompt": "Battle-worn polished gunmetal steel plate armor: highly metallic, many fine scratches, small dents and nicks, brighter polished worn edges, darker oxidised recesses, no gold, no engraving. Plain domed steel rivets. Brown leather straps and belt with iron buckles. Riveted chainmail at joints. Dark matte maroon-brown wool cloak with frayed hem.",
+    "texture_image_url": "",
+    "text_style_prompt": "",
+    "image_style_url": "",
+    "art_style": "",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/tasks/01a243bb-f354-7282-a91e-672ccc60bb6e/output/model.glb?Expires=1796692042&Signature=ZaaJIM0-skwNKjZAPDLYFtFMRprmGtM7RqFQYbbrhJWZrZL5pOOGyBhiJg~bbFlwj~TWXSQ58uAqcz5etGC65sWslSlBMmjobZZTUzyLNbBFPUyBWcKUi1pwjvlAn6O-enWW6cLxlMAWjU1kqZaGL9gZVAcaS4w~l1t9X6vjB3z760vcV9fLfG3N-czm4rxSzM~sQrDhbqmBbm2TiZFl1DyjmuZ1lyMxwtMy9zAcReqeeHeKnX83txJzrug97NBtOsxO7KK4dNiz8ZclL0SGlSsd6dB9Q9dJDEtg45baMVYtBmBfGSkHBWLLCUO-B5tFRiYLwx-w95n-H1erj0dfwQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "hd_texture": true,
+    "texture_resolution": "4k"
+  },
+  "saved_files": [
+    "/Users/jam/golden-brown/assets/model/knight_raw.glb"
+  ],
+  "skipped": [
+    {
+      "key": "thumbnail.primary",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.base_color",
+      "reason": "embedded_textures"
+    },
+    {
+      "key": "texture.0.metallic",
+      "reason": "embedded_textures"
+    },
+    {
+      "key": "texture.0.normal",
+      "reason": "embedded_textures"
+    },
+    {
+      "key": "texture.0.roughness",
+      "reason": "embedded_textures"
+    }
+  ],
+  "downloaded_at": "2026-12-05T01:07:34.997Z"
+}

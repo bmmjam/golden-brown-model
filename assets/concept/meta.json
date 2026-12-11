@@ -1,0 +1,29 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a243b3-5694-72df-ab42-95bd3e8f5592",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1796432157250,
+    "started_at": 1796432157265,
+    "finished_at": 1796432182349,
+    "expires_at": 1796691382349,
+    "image_urls": [
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243b3-b3eb-714d-bb36-d838d4b8cd2b_part_0.png?Expires=1796691382&Signature=a2zuHnEyIpdxoqWKmdikI~C1~YHcMlyTTHzX-JIBUVQNDx0kocHN82WcawdvgSbxvl-Fe589yy0Frl509ZRgN-EeyNv8slfX~Nq91vRAi5mouA~N0c8MiOIpLWjfr~9XOTISZFlfUiIcR27al~aZMrTqcAew7mhHwNdjIv2CPm4queqse5THdNf5rBUBUaiLoJ2qwu14ilmmr~JHkt2~jgUywyN~qH~1pSRY29P6XRWp83WwZKq0QHf06NVRlj-AABAAey9janvFHIY3Uh7rvjXVYVQtbCEDPH8Jgj5grUcqzPalMQTIspb~uMFc0fsyzmROs7DQ6vUxXWHG3Q30uQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243b3-b3eb-714d-bb36-d838d4b8cd2b_part_1.png?Expires=1796691382&Signature=FTmhFge8pzuNrPrrG0j7ihGddJoTc5PwviK3oz1I9XHN81JfvXlq-V~Ps~m1QYM2HvtuprmSKw2Yhro4QTWT7amV0D9t5fxs85lhy308NP2wmMhQffvfD3faq4SRcCZ1Q6HwCoPaxmByfG3iV-~oCv~6qKBkxOAKNZiGJo4lA3aH65z3WzfWHGCQWcuM6BzG~wy3EMLXbjOMIyd-uII0Gk3bmkZ2lDd8HcyYnJzLEDrScoO0g89V4ce42yhTp~OUp46RZPhV3MB1krtvsSWnoPyCLK1ajruMIXFkR78cWUNgoA4ez8loEzdsKtrme-bkABAV08nlac-efBkYUzTBbg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243b3-b3eb-714d-bb36-d838d4b8cd2b_part_2.png?Expires=1796691382&Signature=bSbYIDGgHXAKX1lrV4btT8dxHBQeJJrlVA3TlGoK8UtxwlncqlQguVuBVQM~VtYT0uuDJvwA5IFIShnQ4u4AzNql7tJn004IZa4o3uwf6~reZyXHC5GjtcnDUsMFtE3jHWbtsUv~WrFQWTesmKIE5N2TO0-3CUmevyYN6x6fYJ7~LDiPECzlDZIH7hwu8Kzgx3oS-IRcJ4cB58iWwdtFbko3se2h8fFKJJri6B9Z51tIvpO7eWk0-~R2J7~8dLfeLsAPxgjDKM41a-aNv-Ao2LJPdG7VmVKR8oXV8IBkFwwplOciWFqevaZb5SA1BQ-u7ziv9dBjsg6sPtKH3YXM8g__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Full body medieval knight in ornate full plate armor, A-pose, standing. Dark polished blued steel plates with rich engraved gold filigree trim along every plate edge, gilded rivets. Closed great bascinet / armet helmet with horizontal visor slits and a small gold spike crest on top, gold scrollwork on the visor. Large rounded layered pauldrons with gold engraved borders, articulated lames on arms and fingers of gauntlets, fluted breastplate with gold center ridge, brown leather belt with gold round buckle, tassets over thighs, poleyns with gold rosettes, sabatons. Long deep crimson red velvet cape hanging from the shoulders down to the calves. Longsword in scabbard at left hip with gold crossguard and spiral pommel. Heroic proportions, realistic AAA game character, physically based materials, mirror-like reflective metal. Plain neutral grey background, soft even studio light, whole figure visible, no cropping."
+  },
+  "saved_files": [
+    "/Users/jam/golden-brown/assets/concept/image_0.png",
+    "/Users/jam/golden-brown/assets/concept/image_1.png",
+    "/Users/jam/golden-brown/assets/concept/image_2.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-12-05T00:56:39.748Z"
+}

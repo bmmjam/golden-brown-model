@@ -1,0 +1,29 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a243e1-59bc-770d-9667-4a5b04bb05ba",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1796435172887,
+    "started_at": 1796435172898,
+    "finished_at": 1796435216053,
+    "expires_at": 1796694416053,
+    "image_urls": [
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243e1-fd0b-7439-98ed-3b0955a591ad_part_0.png?Expires=1796694416&Signature=mU4VlkFwyjogLsf2v9PIhZFjLJDeMrm~4EeiwuIJkEyZVLzYSgg4lDozrlXmitUKxxN970kJyhxMX4F-U-5uxSLml6BdAb3EspPwSH8D5DKpwZwSpIkQES34HM4daKEYQpAK2-xiL0bq7ZxOc3R~ggnuk9NzlB-TODVg1xX3zcolWpmL0Sg3bK0QvbkjcwgWoZDCVXaA7KXjf81s4cf2g8UykGrDyuHPwPWqEKyQJF5f4BBNQBb3~tHiOXZ3ALFZUQ5OBRW-nFlwRj97HDhXmxgbZKKjViXbPqtd1a-1fNo~lOGn3NZ8x5igVfjcDdl7scOg0s34T8aNUlf4D3NjHw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243e1-fd0b-7439-98ed-3b0955a591ad_part_1.png?Expires=1796694416&Signature=OJGou0MrHBtGkbJTqwHLGOU2z5sZJgWGwlTG3cWKEPZwJ-cK6Q6ct7WZd7H0ce5CX7WYaBt5oQpyVQe819bScJ68-O3XrQ-1wfKlLxQ4B~LHF0Sehc6SOgsNJQff-ah-Ve2vee8qmrjaNG1-UYN6-81k5TMfsxWdPhTfMLOSwm9NatqSpSNq22Y52A4mvAHrhy5uPf~2xef81rgFuFnihuxsTXeSBGzgay1xtVcoKJi953tlCQ8Dhu9FqS9K6U8bh0Ro7OnTNx-fM9vWKmSL1bN1baXMiaoz8gYILMFAS3gVcH24epjZh-upphCe7XqfOvVkfBWFu4nB95o82Qs4~A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "https://assets.meshy.ai/827ece1a-96ff-493a-8647-a98e2591bf45/uploads/multi_view_image_01a243e1-fd0b-7439-98ed-3b0955a591ad_part_2.png?Expires=1796694416&Signature=fJG1-IuFPE5yHQa2B8ClTcJ6jjbyMywsauyDaNfwJVqthj-Hp6WfkYI3jCVlAjf-~r2~3ixL344j4tyKYB263Zh9yVFkbglhLaPJQk8ZPQ7cqFNxxwUqz9un6Jd0VwBzJ~gbUQNjvoFSCRmgcJTPPDIKQT4jCto7Ag1NktMEGMwMwxMPOLtfIW5gQuGWb0xH3wZOU~ozQqsMgVeLcrhuLfyslGfOfT1jUwswk~Q-cuJ0Zagj4TsM6owaKKmU0sizcx~lIFq0uPjS90hYnxY4sAQ-aq4oGnWRihHRWjVsoG~GNpR6mENRP1g-tvZiXhcjqzOGfzOFa-BgyIldEA1whQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-sunburst",
+    "prompt": "Towering massive medieval knight, heroic proportions of a strongman: extremely broad shoulders, huge rounded layered pauldrons rising above the shoulder line, deep barrel chest, thick heavy globose breastplate with a single subtle central ridge, powerful arms and legs, height about 2 metres. Late 15th century full plate in dark gunmetal steel, thick heavy plates with deep rolled edges, hammered forging texture, layered articulated lames, plain domed rivets, brown leather straps with iron buckles, riveted mail at joints, a thick quilted gambeson visible at the collar. Closed rounded armet helmet with a narrow eye slit and breathing holes, no crest. Battle-worn yet noble: fine scratches, small dents, polished worn highlights, dark oxidised recesses. Absolutely no gold, no engraving, no ornament. Plain heavy dark maroon-brown wool cloak from both shoulders to the calves, longsword sheathed at the left hip in a dark leather scabbard. Ultra detailed AAA cinematic game character reference, sharp, A-pose, plain grey studio background, whole figure visible."
+  },
+  "saved_files": [
+    "/Users/jam/golden-brown/assets/concept_v4_B/image_0.png",
+    "/Users/jam/golden-brown/assets/concept_v4_B/image_1.png",
+    "/Users/jam/golden-brown/assets/concept_v4_B/image_2.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-12-05T01:47:00.998Z"
+}

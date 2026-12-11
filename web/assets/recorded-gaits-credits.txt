@@ -1,0 +1,8 @@
+Golden Brown — recorded locomotion
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+Размеренный: CMU Graphics Lab trials 07_05 (walk) and 09_04 (run).
+Свободный: CMU Graphics Lab trials 07_01 (walk) and 09_01 (run).
+The takes were looped, retimed and retargeted to the knight. Terrain contact is calculated in the game.
+Armour movement reference: Daniel Jaquet, Sample of the gait analysis in armour, Artanim Foundation, Geneva.
+https://mediaserver.unige.ch/index.php/play/90868

@@ -1,0 +1,29 @@
+Golden Brown landscape assets
+
+valley-tree.glb — adapted trunk, branches, bark textures and canopy distribution from Tree Small 02 by Rico Cilliers, Poly Haven (CC0).
+https://polyhaven.com/a/tree_small_02
+
+moss-stones.glb — simplified scans and PBR textures from Rock Moss Set 01, Poly Haven (CC0).
+https://polyhaven.com/a/rock_moss_set_01
+https://polyhaven.com/license
+
+ridges.i16 — elevation samples near Linville Gorge, North Carolina, USA. Source: Mapzen Terrain Tiles, Terrarium / zoom 12. The source heights are resampled and artistically scaled in the game.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+hill-castle.glb — optimized from the project’s Meshy_AI_Twilight_Castle_on_the_Hill_20261205_generate.glb. Game materials, UV projections and baked vertex occlusion added for this scene.
+
+highland-relief.i16 — elevation samples across Torridon, Scotland. Terrain Tiles / Terrarium, zoom 12. Resampled, offset and scaled to match the valley.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+moor-colour / moor-normal and crag-colour / crag-normal — albedo and tangent-space normals from Aerial Grass Rock and Aerial Rocks 02, Poly Haven (CC0).
+https://polyhaven.com/a/aerial_grass_rock
+https://polyhaven.com/a/aerial_rocks_02
+
+canopy-slices.glb and crown-light.rgba — directional canopy slices and light transmission sampled from the original Tree Small 02 mesh and textures, Poly Haven (CC0).
+https://polyhaven.com/a/tree_small_02
+
+highland-colour.webp — cropped and resampled satellite imagery with local contrast and horizon occlusion from EOxCloudless 2016, by EOX IT Services GmbH. Contains modified Copernicus Sentinel data 2016 & 2017. CC BY 4.0.
+https://cloudless.eox.at/
+https://creativecommons.org/licenses/by/4.0/

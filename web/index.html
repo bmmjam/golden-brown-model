@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Golden Brown — Рыцарь</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #120c06; font-family: "Cormorant Garamond", Georgia, serif; }
+  canvas { display: block; }
+  #overlay {
+    position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #f3e2c0; text-align: center; cursor: pointer; transition: opacity .8s ease;
+    background: radial-gradient(ellipse at center, rgba(30,18,6,.25) 0%, rgba(12,7,2,.8) 100%);
+  }
+  #overlay.hidden { opacity: 0; pointer-events: none; }
+  #overlay h1 { font-size: clamp(42px, 7vw, 96px); font-weight: 400; letter-spacing: .18em; margin: 0 0 .2em;
+    text-shadow: 0 0 40px rgba(255,190,90,.45); }
+  #overlay .sub { font-size: 18px; letter-spacing: .3em; opacity: .75; margin-bottom: 3em; text-transform: uppercase; }
+  #overlay .keys { font-size: 16px; line-height: 1.9; opacity: .85; letter-spacing: .05em; }
+  #overlay .keys b { display: inline-block; min-width: 92px; text-align: right; margin-right: 14px; color: #ffd28a; font-weight: 600; }
+  #overlay .start { margin-top: 2.6em; font-size: 15px; letter-spacing: .35em; text-transform: uppercase; animation: pulse 2.4s infinite; }
+  #loading { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%); color: #e8cf9f; letter-spacing: .25em; font-size: 13px; text-transform: uppercase; }
+  @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+  #hint { position: fixed; left: 22px; bottom: 18px; color: rgba(243,226,192,.55); font-size: 13px; letter-spacing: .08em; pointer-events: none; }
+
+  #overlay { z-index: 1; }
+  #overlay a { color:#ecd8b5; margin-top:1.25rem; font-size:15px; text-underline-offset:4px; }
+  #loading { z-index:2; pointer-events:none; }
+  #motion-review { position:fixed; z-index:3; top:14px; left:50%; transform:translateX(-50%); background:#171812e8; color:#efe5d2; padding:7px 10px; border-radius:6px; font:14px Georgia,serif; text-align:center; }
+  #motion-review nav { display:flex; gap:4px; }
+  #motion-review button { white-space:nowrap; font:inherit; cursor:pointer; padding:5px 8px; background:transparent; color:inherit; border:1px solid transparent; border-radius:3px; }
+  #motion-review button[aria-pressed="true"] { border-color:#ac926b; background:#4d4130; }
+  #motion-review p { margin:6px 0 0; font-size:12px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="overlay">
+  <h1>GOLDEN BROWN</h1>
+  <div class="sub">Рыцарь</div>
+  <div class="keys">
+    <div><b>WASD</b>идти</div>
+    <div><b>Мышь</b>камера</div>
+    <div><b>Колесо</b>приблизить</div>
+  </div>
+  <a id="motion-link" href="?motion">Сравнить походки</a>
+  <a id="normal-link" href="./" hidden>Вернуться в игру</a>
+  <div class="start" id="start">загрузка…</div>
+</div>
+<div id="loading"></div>
+<section id="motion-review" aria-label="Сравнение походок" hidden><nav aria-label="Вариант шага"></nav><p><output>Стойка</output> · WASD — шаг · S — вниз по склону</p></section>
+<div id="hint">Esc — пауза</div>
+<script type="module" src="./main.js?v=walking-only"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Golden Brown — свободное передвижение
+
+Походный шаг: walking_man из assets/anim/walk.glb.
+Для быстрого шага использована запись 07_01 из CMU Graphics Lab.
+Движения перенесены на игровой скелет. Положение головы и траектории рук адаптированы под рыцарские латы.
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.

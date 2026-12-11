@@ -1,0 +1,9 @@
+armour-movement.wav contains edited excerpts of Plate Armor- Rustle 3, 4 and 5 by sgossner, from Freesound.
+https://freesound.org/people/sgossner/sounds/209400/
+https://freesound.org/people/sgossner/sounds/209405/
+https://freesound.org/people/sgossner/sounds/209404/
+
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Edits for Golden Brown include trimming, fades, mono mixdown, equalisation, level matching and compilation into a sample bank.
